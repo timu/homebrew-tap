@@ -1,8 +1,8 @@
 class ScaleLog < Formula
   desc "Menu bar app for the Xiaomi Mi Body Composition Scale 2, fully local"
   homepage "https://github.com/timu/scale-log"
-  url "https://github.com/timu/scale-log/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "89bd88fdd2195c429c88f45fb90403939cffdbc3756f3c098cfb8d6ce2b0de09"
+  url "https://github.com/timu/scale-log/archive/refs/tags/v1.0.1.tar.gz"
+  sha256 "18c773732684bf731e8092cc953d77e43454572549a67fbd68368c715d3a9a29"
   license "MIT"
 
   depends_on macos: :sonoma
