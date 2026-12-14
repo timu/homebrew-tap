@@ -1,8 +1,8 @@
 class ThermoLog < Formula
   desc "Menu bar app for the Xiaomi LYWSD03MMC thermometer, fully local"
   homepage "https://github.com/timu/thermo-log"
-  url "https://github.com/timu/thermo-log/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "831dd67a39a5ff2b1a8026d1d14b923505ed84a7fa89ae901543c1ffc4f10de1"
+  url "https://github.com/timu/thermo-log/archive/refs/tags/v1.1.1.tar.gz"
+  sha256 "440cc09cf89e162950561d043d3f66009244623745547aa561c1088abac15699"
   license "MIT"
 
   depends_on macos: :sonoma
